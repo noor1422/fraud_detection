@@ -1,2 +1,11 @@
 # fraud_detection
-Bootcamp_projec
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+joblib
+
+
